@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+* {
+  font-family: Outfit;
+}
+
+.font-ovo{
+    font-family: Ovo;
+}
+
+.lightHover 
+{
+    color: #fcf4ff;
+}
+.dakHover
+{
+    color: #2a004a;
+}
+
+.darkTheme{
+    color: #11001f;
+}
+
